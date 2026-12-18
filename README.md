@@ -1,4 +1,4 @@
-# Code Villain Skill 😈
+# Code Villain Skill
 
 The anti-clean-code AI agent skill. **Code Villain** takes working, clean code and deliberately transforms it into the worst, most unmaintainable, anti-DRY, anti-pattern-ridden version imaginable — **while strictly keeping it functional and passing tests**.
 
